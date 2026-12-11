@@ -1,5 +1,4 @@
 
-
 # Linux SSH Remote Access Lab
 
 ## Overview
@@ -125,9 +124,9 @@ Network commands covered:
 
 Simulated an SSH connection failure to practise service troubleshooting and recovery.
 
-Stopped the SSH service and discovered that the SSH socket was still active and could trigger the service when incoming connections arrived.
+Stopped the SSH service using `sudo systemctl stop ssh`, but discovered that new SSH connections were still possible because `ssh.socket` remained active and could trigger the service when incoming connections arrived.
 
-Stopped `ssh.socket` to prevent new SSH connections and verified that the socket became inactive.
+Stopped `ssh.socket` separately to prevent new SSH connections and verified that the socket became inactive.
 
 Tested the connection using PuTTY and confirmed that the connection failed.
 
@@ -157,4 +156,3 @@ Screenshots:
 - DNS and IP connectivity testing
 - Virtual machine administration
 - Basic fault diagnosis and recovery
-
