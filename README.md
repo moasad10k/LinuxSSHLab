@@ -1,18 +1,8 @@
+
 # Linux SSH Remote Access Lab
 
-## Project Overview
-This project involves setting up an Ubuntu Server virtual machine using Oracle VirtualBox and remotely connecting to it from a Windows computer using PuTTY and SSH.
-
-The aim is to develop practical Linux skills, understand remote server access, and practise basic troubleshooting relevant to IT Support and Data Centre Operations.
-
-## Objectives
-- Install Ubuntu Server in Oracle VirtualBox.
-- Install and configure OpenSSH Server.
-- Connect remotely from Windows using PuTTY.
-- Practise basic Linux terminal commands.
-- Check server resources and system status.
-- Perform basic network connectivity checks.
-- Troubleshoot common SSH connection issues.
+## Overview
+This project demonstrates the setup of an Ubuntu Server virtual machine and remote access from a Windows machine using SSH and PuTTY. It focuses on Linux fundamentals, remote server administration, system monitoring and basic troubleshooting relevant to IT Support and Data Centre Operations.
 
 ## Lab Environment
 - Host OS: Windows
@@ -20,76 +10,93 @@ The aim is to develop practical Linux skills, understand remote server access, a
 - Guest OS: Ubuntu Server
 - SSH Client: PuTTY
 - SSH Server: OpenSSH
-- Network Configuration: To be confirmed during setup.
+- Network Configuration: To be documented
 
 ## Lab Setup
 
-### Step 1 – Install Ubuntu Server
-- Create a virtual machine in Oracle VirtualBox.
-- Install Ubuntu Server.
-- Complete the initial setup and verify that the server starts successfully.
+### 1. Virtual Machine Configuration
+Created an Ubuntu Server virtual machine using Oracle VirtualBox.
 
-### Step 2 – Install OpenSSH Server
-- Update Ubuntu packages.
-- Install OpenSSH Server.
-- Check that the SSH service is running.
+![Virtual Machine Configuration](screenshots/01-vm-configuration.png)
 
-### Step 3 – Identify the Server IP Address
-- Use Linux networking commands to identify the Ubuntu Server IP address.
+### 2. Ubuntu Server Installation
+Installed Ubuntu Server and completed the initial system configuration.
 
-### Step 4 – Connect Using PuTTY
-- Open PuTTY on Windows.
-- Enter the Ubuntu Server IP address.
-- Select SSH and port 22.
-- Establish the connection and log in.
+![Ubuntu Server Installation](screenshots/02-ubuntu-installation.png)
 
-## Linux Commands
+### 3. Ubuntu Server Login
+Successfully logged into the Ubuntu Server terminal.
 
-| Command | Purpose |
-|---|---|
-| `whoami` | Display current user |
-| `hostname` | Display computer name |
-| `ip a` | Display network information |
-| `uptime` | Check system uptime |
-| `df -h` | Check disk usage |
-| `free -h` | Check memory usage |
-| `ls` | List files and directories |
-| `pwd` | Display current directory |
-| `systemctl status ssh` | Check SSH service status |
-| `ping` | Test network connectivity |
+![Ubuntu Server Login](screenshots/03-ubuntu-login.png)
 
-## Troubleshooting Exercises
+## SSH Configuration and Remote Access
 
-### Exercise 1 – SSH Connection Failure
-- Stop the SSH service on Ubuntu.
-- Attempt to connect using PuTTY.
-- Investigate the connection failure.
-- Restart the SSH service.
-- Verify that remote access works again.
+### 4. OpenSSH Installation
+To be completed.
 
-### Exercise 2 – Network Connectivity
-- Check the Ubuntu Server IP address.
-- Test network connectivity.
-- Investigate any connection issues.
+![OpenSSH Installation](screenshots/04-openssh-installation.png)
 
-### Exercise 3 – Server Health Checks
-- Check system uptime.
-- Review memory usage.
-- Check available disk space.
-- Record the results.
+### 5. SSH Service Verification
+To be completed.
 
-## Skills Developed
+![SSH Service Status](screenshots/05-ssh-service-status.png)
+
+### 6. Server IP Address Configuration
+To be completed.
+
+![Server IP Address](screenshots/06-server-ip-address.png)
+
+### 7. PuTTY SSH Connection
+To be completed.
+
+![PuTTY SSH Connection](screenshots/07-putty-connection.png)
+
+### 8. Successful Remote Login
+To be completed.
+
+![Successful SSH Login](screenshots/08-successful-ssh-login.png)
+
+## Linux Command-Line Practice
+
+Practised essential Linux commands for system navigation, user identification, network configuration and system administration.
+
+Commands covered:
+- `whoami`
+- `hostname`
+- `pwd`
+- `ls -la`
+- `ip a`
+- `uptime`
+- `df -h`
+- `free -h`
+- `top`
+
+![Linux Command-Line Practice](screenshots/09-linux-commands.png)
+
+## System Monitoring and Service Management
+
+Practised checking system resources, running processes and SSH service status.
+
+![System Monitoring](screenshots/10-system-monitoring.png)
+
+## Network Troubleshooting
+
+Performed network connectivity checks and investigated common SSH connection issues.
+
+![Network Troubleshooting](screenshots/11-network-troubleshooting.png)
+
+## SSH Troubleshooting
+
+Simulated an SSH service failure, investigated the connection issue, restored the service and verified remote access.
+
+![SSH Troubleshooting](screenshots/12-ssh-troubleshooting.png)
+
+## Skills Practised
 - Ubuntu Linux fundamentals
-- SSH remote access
-- PuTTY configuration
-- Linux command-line operations
-- Network troubleshooting
-- Linux service management
-- Basic server monitoring
+- Linux Command-Line Interface (CLI)
+- SSH and OpenSSH
+- Remote server access using PuTTY
+- Linux system monitoring
+- Service management
+- Network connectivity troubleshooting
 - Virtual machine administration
-
-## Data Centre Relevance
-This lab provides practical experience with Linux server environments, remote access, basic system monitoring, and troubleshooting. These are foundational skills relevant to Data Centre Operations and IT Support.
-
-## Project Status
-In Progress
